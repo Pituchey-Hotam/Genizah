@@ -77,7 +77,7 @@ function Real-PrintDialog($hwnd,$buttonText){
         if([IO.File]::Exists($path)){Reply $path|Out-Null;throw 'Print handler returned without a dialog'}
         $handle=[IntPtr]::Zero
         do{
-            $handle=[PrintDialogWindows]::FindNext($handle,'גניזה — הדפסה')
+            $handle=[PrintDialogWindows]::FindNext($handle,'הגונז — הדפסה')
             if($handle -eq [IntPtr]::Zero){break}
             $dialogProcessId=[uint32]0
             [PrintDialogWindows]::GetWindowThreadProcessId($handle,[ref]$dialogProcessId)|Out-Null

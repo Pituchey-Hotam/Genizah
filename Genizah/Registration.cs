@@ -66,6 +66,19 @@ namespace Genizah
             }
         }
 
+        // An automatic upgrade from the old installer leaves Word's display strings in place.
+        public static void RefreshDisplayName()
+        {
+            try
+            {
+                using (RegistryKey key = Registry.CurrentUser.OpenSubKey(AddInKey, writable: true))
+                    foreach (string field in new[] { "FriendlyName", "Description" })
+                        if (key?.GetValue(field) as string == "Genizah")
+                            key.SetValue(field, "הגונז");
+            }
+            catch (Exception) { /* A display label must never block updates. */ }
+        }
+
         /// <summary>Removes the inclusion entries for version folders under <paramref name="root"/> that are gone.</summary>
         public static void ForgetMissing(string root)
         {

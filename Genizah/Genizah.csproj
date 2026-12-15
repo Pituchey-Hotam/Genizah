@@ -26,6 +26,8 @@
     <NoStandardLibraries>false</NoStandardLibraries>
     <RootNamespace>Genizah</RootNamespace>
     <AssemblyName>Genizah</AssemblyName>
+    <ProductName>הגונז</ProductName>
+    <OfficeApplicationDescription>$(ProductName)</OfficeApplicationDescription>
     <LoadBehavior>3</LoadBehavior>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <DefineConstants>VSTO40</DefineConstants>

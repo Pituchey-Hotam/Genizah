@@ -14,8 +14,8 @@
 
 [Setup]
 AppId={{83AF029A-C5BF-4EC3-A4A4-5A4226B8C653}
-AppName=Genizah
-AppVerName=Genizah {#Version}
+AppName=הגונז
+AppVerName=הגונז {#Version}
 AppVersion={#Version}
 AppPublisher=Genizah
 AppPublisherURL=https://github.com/Pituchey-Hotam/Genizah
@@ -33,7 +33,7 @@ OutputBaseFilename=Genizah-Setup-{#Version}
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
-UninstallDisplayName=Genizah
+UninstallDisplayName=הגונז
 ; Files in use are the add-in's, which Word only reads at startup: no need to close it.
 CloseApplications=no
 
@@ -41,10 +41,10 @@ CloseApplications=no
 Name: "he"; MessagesFile: "compiler:Languages\Hebrew.isl"
 
 [CustomMessages]
-he.NoVsto=לא נמצאה ההרחבה של Microsoft להרצת תוספים של Office (Visual Studio Tools for Office Runtime), שגניזה צריכה כדי לפעול.%n%nאפשר להתקין אותה מאתר Microsoft. להמשיך בכל זאת?
+he.NoVsto=לא נמצאה ההרחבה של Microsoft להרצת תוספים של Office (Visual Studio Tools for Office Runtime), שהגונז צריך כדי לפעול.%n%nאפשר להתקין אותה מאתר Microsoft. להמשיך בכל זאת?
 
 [Messages]
-he.FinishedLabelNoIcons=גניזה הותקנה, ותיטען בהפעלה הבאה של Word.
+he.FinishedLabelNoIcons=הגונז הותקן וייטען בהפעלה הבאה של Word.
 
 [Files]
 Source: "{#Source}\*"; DestDir: "{app}\versions\{#Version}"; Flags: recursesubdirs ignoreversion
@@ -132,8 +132,8 @@ begin
   Trust(Url);
   RegWriteStringValue(HKCU, AddInKey, 'Manifest', Url + '|vstolocal');
   RegWriteDWordValue(HKCU, AddInKey, 'LoadBehavior', 3);
-  RegWriteStringValue(HKCU, AddInKey, 'FriendlyName', 'Genizah');
-  RegWriteStringValue(HKCU, AddInKey, 'Description', 'Genizah');
+  RegWriteStringValue(HKCU, AddInKey, 'FriendlyName', 'הגונז');
+  RegWriteStringValue(HKCU, AddInKey, 'Description', 'הגונז');
 end;
 
 { Removes the add-in's registration, and every inclusion entry for one of its version folders,

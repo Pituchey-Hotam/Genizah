@@ -326,7 +326,7 @@ namespace Genizah.Results
             }
             catch (COMException ex)
             {
-                System.Windows.Forms.MessageBox.Show("לא ניתן לשנות את השם במסמך: " + ex.Message, "צנזור גניזה");
+                System.Windows.Forms.MessageBox.Show("לא ניתן לשנות את השם במסמך: " + ex.Message, "הגונז");
             }
             finally
             {

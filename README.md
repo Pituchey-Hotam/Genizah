@@ -1,12 +1,12 @@
-# Genizah
+# Hagonez (הגונז)
 
 [![Latest version](https://img.shields.io/github/v/release/Pituchey-Hotam/Genizah?filter=v*&label=latest%20version)](https://github.com/Pituchey-Hotam/Genizah/releases/latest)
 
-Genizah is a Word add-in that automatically finds divine names in Hebrew documents and changes
+Hagonez is a Word add-in that automatically finds divine names in Hebrew documents and changes
 their spelling, including names that require understanding the context.
 
 Finding these names takes more than search and replace: אל can be a preposition, and אלהים can
-refer to judges or foreign gods. Genizah uses a completely local AI model trained on the Hebrew Bible, prayer
+refer to judges or foreign gods. Hagonez uses a completely local AI model trained on the Hebrew Bible, prayer
 books and modern Torah articles to estimate whether each occurrence is a divine name. It
 changes likely divine names to modified spellings, leaves likely ordinary uses, and asks you
 to review uncertain cases. The model runs entirely on your computer; your text is never sent
@@ -15,9 +15,9 @@ update checks and that sharing need an internet connection.
 
 ![The review pane beside a document](docs/images/review-pane.png)
 
-## Genizah in action
+## Hagonez in action
 
-Click <strong>סקירת שמות</strong> in the <strong>גניזה</strong> group on Word's
+Click <strong>סקירת שמות</strong> in the <strong>הגונז</strong> group on Word's
 <strong>סקירה</strong> (Review) tab to scan the document and open the review pane.
 
 <table>
@@ -32,11 +32,11 @@ or <strong>השאר</strong>. You can change any decision and restore censored n
 pane offers to send your decisions on uncertain names, and on any you reversed, to help train
 the model. See <a href="#sharing-decisions">what is sent</a>.</p>
 <p><strong>Print with a final check.</strong> If names still need a decision, or the document
-hasn't been reviewed, Genizah asks before printing.</p>
+hasn't been reviewed, Hagonez asks before printing.</p>
 <a href="docs/images/print-check.png"><img src="docs/images/print-check.png" alt="The check before printing" width="520"></a>
 </td>
 <td width="35%" valign="top">
-<p><strong>Choose your settings.</strong> Open the small arrow in the <strong>גניזה</strong>
+<p><strong>Choose your settings.</strong> Open the small arrow in the <strong>הגונז</strong>
 ribbon group to choose each name's spelling, toggle print checks, automatic updates and the
 offer to share decisions, and see the installed version and update status.</p>
 <a href="docs/images/settings.png"><img src="docs/images/settings.png" alt="The settings dialog" width="260"></a>
@@ -49,7 +49,7 @@ offer to share decisions, and see the installed version and update status.</p>
 Download `Genizah-Setup-<version>.exe` from the
 [latest release](https://github.com/Pituchey-Hotam/Genizah/releases/latest) and run it. It
 needs Word for Windows (64-bit). The model is included and runs on your own computer, so your
-documents never leave it and no internet connection is needed. When one is available, Genizah
+documents never leave it and no internet connection is needed. When one is available, Hagonez
 updates itself in the background.
 
 ### Sharing decisions
@@ -73,7 +73,7 @@ No document names, paths, or account or computer names are sent, and the server 
 your IP address. To stop the offer, clear **הצע לשתף את ההכרעות שלי, כדי שהמודל ישאל פחות** in
 the settings. **מחק את ההכרעות ששיתפתי** there deletes everything shared from this install.
 
-**Genizah is an aid, not a guarantee.** It can censor nondivine words; and in rare cases miss a name.
+**Hagonez is an aid, not a guarantee.** It can censor nondivine words; and in rare cases miss a name.
 Review the results before relying on it.
 
 Found a bug or something that doesn't look right? I'd be glad to hear about it—please
@@ -101,7 +101,7 @@ halachic authority they follow.
 
 ## The model
 
-Genizah uses a fine-tuned version of [BEREL 3.0](https://huggingface.co/dicta-il/BEREL_3.0),
+Hagonez uses a fine-tuned version of [BEREL 3.0](https://huggingface.co/dicta-il/BEREL_3.0),
 DICTA's language model for rabbinic Hebrew. Its 12-layer encoder reads a candidate name with
 up to 32 normalized characters on either side and produces a score for whether it is divine.
 Per-name thresholds turn that score into a decision: leave, ask, or censor.
