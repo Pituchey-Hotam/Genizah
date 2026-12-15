@@ -33,7 +33,7 @@ namespace Genizah
         private bool reconciling;
         private bool editingResult;
         private bool shuttingDown;
-        private const string Title = "צנזור גניזה";
+        private const string Title = "הגונז";
         // Word's undo record and screen updating are application-wide: serialize scans.
         private readonly SemaphoreSlim scanGate = new SemaphoreSlim(1, 1);
         internal UiSynchronizationContext UiContext { get; private set; }
@@ -58,7 +58,7 @@ namespace Genizah
         /// <summary>Says so quietly: on Word's status bar now, and above the results of the next scan.</summary>
         private void AnnounceUpdate(Version version)
         {
-            updateNotice = $"גרסה {version} של גניזה הותקנה, ותפעל מההפעלה הבאה של Word.";
+            updateNotice = $"גרסה {version} של הגונז הותקנה, ותפעל מההפעלה הבאה של Word.";
             try { Application.StatusBar = updateNotice; }
             catch (Exception) { }
         }
@@ -77,7 +77,7 @@ namespace Genizah
             RemoveClosedWindows();
             if (windows.TryGetValue(window.Hwnd, out var state)) return state;
             state = new WindowResults { Document = window.Document };
-            state.Pane = CustomTaskPanes.Add(state.Control, "תוצאות גניזה", window);
+            state.Pane = CustomTaskPanes.Add(state.Control, "תוצאות הגונז", window);
             state.Control.ResultChanged += (sender, args) => RecordReview(state);
             state.Control.ReviewRequested += (sender, args) => ReconcileDocument(state.Document);
             state.Control.ScanRequested += (sender, args) => CensorNames(state.Document, window: window);
