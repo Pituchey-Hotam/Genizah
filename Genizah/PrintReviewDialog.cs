@@ -21,7 +21,7 @@ namespace Genizah
 
         private PrintReviewDialog(PrintReviewStatus status, int pending)
         {
-            Title = "גניזה — הדפסה";
+            Title = "הגונז — הדפסה";
             Width = 500;
             SizeToContent = SizeToContent.Height;
             ResizeMode = ResizeMode.NoResize;

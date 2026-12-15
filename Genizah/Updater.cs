@@ -48,6 +48,7 @@ namespace Genizah
             try
             {
                 if (!IsInstalled) return;
+                Registration.RefreshDisplayName();
                 if (!AddInSettings.Current.CheckForUpdates)
                 {
                     Log(UpdateOutcome.Disabled, null, "");

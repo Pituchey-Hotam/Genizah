@@ -55,7 +55,7 @@
             ribbonDialogLauncherImpl1.ScreenTip = "הגדרות צנזור";
             this.genizahGroup.DialogLauncher = ribbonDialogLauncherImpl1;
             this.genizahGroup.Items.Add(this.CensorNamesBtn);
-            this.genizahGroup.Label = "גניזה";
+            this.genizahGroup.Label = "הגונז";
             this.genizahGroup.Name = "genizahGroup";
             this.genizahGroup.DialogLauncherClick += new Microsoft.Office.Tools.Ribbon.RibbonControlEventHandler(this.GenizahGroup_DialogLauncherClick);
             // 

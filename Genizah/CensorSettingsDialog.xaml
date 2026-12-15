@@ -1,7 +1,7 @@
 <Window x:Class="Genizah.CensorSettingsDialog"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="הגדרות גניזה"
+        Title="הגדרות הגונז"
         Icon="/Genizah;component/Resources/Settings.ico"
         FlowDirection="RightToLeft"
         FontFamily="Segoe UI" FontSize="12"
@@ -78,16 +78,16 @@
                 <StackPanel>
                     <CheckBox x:Name="checkBeforePrinting" FontSize="13" VerticalContentAlignment="Center"
                               Content="בדוק את מצב הסקירה לפני הדפסה" Margin="0,0,0,10"
-                              ToolTip="כאשר האפשרות כבויה, גניזה אינה בודקת או מציגה הודעות בעת הדפסה."/>
+                              ToolTip="כאשר האפשרות כבויה, הגונז אינו בודק או מציג הודעות בעת הדפסה."/>
                     <CheckBox x:Name="checkForUpdates" FontSize="13" VerticalContentAlignment="Center"
-                              Content="עדכן את גניזה אוטומטית"
+                              Content="עדכן את הגונז אוטומטית"
                               ToolTip="בכל הפעלה של Word, בדוק אם יש גרסה חדשה והתקן אותה ברקע. היא תפעל מההפעלה הבאה."/>
                     <TextBlock x:Name="updateStatus" Foreground="{StaticResource SecondaryText}"
                                Margin="20,4,0,0" MaxWidth="320" HorizontalAlignment="Left" TextWrapping="Wrap"/>
                     <StackPanel x:Name="contributions" Margin="0,10,0,0">
                         <CheckBox x:Name="offerContributions" FontSize="13" VerticalContentAlignment="Center"
-                                  Content="הצע לשתף את ההכרעות שלי, כדי לשפר את הדיוק של גניזה"
-                                  ToolTip="בסיום סקירה, גניזה תציע לשתף את ההכרעות שלך על שמות שהמודל לא היה בטוח בהם או שתיקנת: כמה מילים סביב כל שם."/>
+                                  Content="הצע לשתף את ההכרעות שלי, כדי לשפר את הדיוק של הגונז"
+                                  ToolTip="בסיום סקירה, הגונז יציע לשתף את ההכרעות שלך על שמות שהמודל לא היה בטוח בהם או שתיקנת: כמה מילים סביב כל שם."/>
                         <CheckBox x:Name="shareAutomatically" Margin="20,6,0,0" VerticalContentAlignment="Center"
                                   IsEnabled="{Binding IsChecked, ElementName=offerContributions}"
                                   Content="שתף אוטומטית בסיום כל סקירה, בלי לשאול"/>
